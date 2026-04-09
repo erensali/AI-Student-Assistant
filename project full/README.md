@@ -1,50 +1,42 @@
-# Welcome to your Expo app 👋
+AI Учебен Асистент - Финален проект
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
 
-1. Install dependencies
+📌 Описание на проекта
+Този проект представлява мултимодално мобилно приложение (разработено с React Native и Expo), което служи като интелигентен учебен асистент. Приложението използва най-модерния модел на Google - Gemini 2.5 Flash, чрез директна интеграция на официалното API (Serverless архитектура), без нужда от поддръжка на локален бекенд сървър.
 
-   ```bash
-   npm install
-   ```
+ Покрити изисквания от заданието
+Интеграция на ИИ (40 т.): Успешна интеграция на Google Gemini 2.5 Flash API за обработка на потребителските заявки в реално време с минимално забавяне.
 
-2. Start the app
+Мултимодални модели (Седмица 6): Приложението надгражда стандартния текстов чат, като поддържа качване на изображения (снимки на задачи, графики, документи). Изкуственият интелект анализира визуално подадената информация (Vision) и връща контекстуален отговор.
 
-   ```bash
-   npx expo start
-   ```
+Prompt Engineering (20 т. / Седмица 3): В основната логика на кода е заложен системен промпт ("Анализирай това изображение и отговори професионално на български."), който контролира поведението на модела и му задава роля на преподавател/асистент.
 
-In the output, you'll find options to open the app in a
+Мобилно приложение (БОНУС +10 т.): Проектът е разработен с крос-платформения фреймуърк React Native, което го прави пълноценно мобилно приложение, напълно съвместимо с iOS, Android и Web среда.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+UI/UX Дизайн (20 т.): Изграден е първокласен потребителски интерфейс (Premium UI). Имплементирани са съвременни похвати: "Floating UI" (плаващи елементи), "Glassmorphism" (ефект на матирано стъкло), дълбок абстрактен градиентен фон (Deep Tech Background) със слоести 3D сенки, както и автоматично управление на скролването за оптимално потребителско изживяване.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+🛠 Технологичен стек
+Front-end: React Native, Expo, React Hooks (useState, useEffect, useRef)
 
-## Get a fresh project
+AI Integration: @google/generative-ai (Официален Google SDK)
 
-When you're ready, run:
+Навигация и Маршрутизация: expo-router (С глобално управление на хедърите чрез _layout.tsx)
 
-```bash
-npm run reset-project
-```
+Медия и Дизайн: expo-image-picker (достъп до галерия), expo-linear-gradient (визуални ефекти).
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+ Инструкции за стартиране (Локално)
+Клонирайте хранилището или изтеглете кода локално на вашия компютър.
 
-## Learn more
+Отворете терминал (Command Prompt) в основната папка на проекта и инсталирайте нужните зависимости:
+npm install
+npx expo install expo-image-picker expo-linear-gradient expo-router
+npm install @google/generative-ai
 
-To learn more about developing your project with Expo, look at the following resources:
+Отворете файла app/index.tsx (или основния файл с логиката) и се уверете, че има поставен валиден Google Gemini API ключ на съответния ред:
+const API_KEY = "ВАШИЯТ_API_КЛЮЧ";
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Стартирайте проекта (препоръчително е изчистване на кеша за правилно зареждане на Expo Router):
+npx expo start -c
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Натиснете "w" в конзолата, за да отворите приложението в уеб браузър, или сканирайте генерирания QR код с приложението Expo Go на вашия мобилен телефон.
